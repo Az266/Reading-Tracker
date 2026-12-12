@@ -6,17 +6,17 @@
 The aim of this project is to help users find books:
 1. A book of their choice
 2. A book that is recommended via topic_choice
-The project uses a Open Libary API to retrieve book data allowing users to select books, deadline  and manage their reading, and finally save it all into a CSV file.
+The project uses the Open Libary API to retrieve book data allowing users to select books, deadline  and manage their reading, and finally save it all into a CSV file.
 
 ---
-## Importance of project
+## Importance of theproject
 
 - This project helps users stay organised with their reading.
-- Allows users to stay consistent and meet personal deadline.
+- Allows users to stay consistent and meet personal deadlines.
 - - Not only does the program set a deadline for the user:
   - the user can also select their status.
   - users can select a deadline
-  - or the programs generate it for them allowing them to manage thier reading.
+  - or the program generate it for them allowing them to manage thier reading.
     
 It filters the API into topic or allows users to quickly retrive a book choice of their own. 
 - The program allows users to keep track of their reading acting as its own personal database
@@ -55,7 +55,7 @@ The project uses the OpenLibrary Search API:
 
 # Personal Improvement:
 
-Initially I created a function that was committed to more than 1 single responsibility, going against the **Single Responsibility Principle (srp)**. I created my own **code smell**  :skunk:
+Initially I created a function that was committed to more than 1 single responsibility, going against the **Single Responsibility Principle (SRP)**. I created my own **code smell**  :skunk:
 To resolve this, I went for an iterative approach where I  refractored the code separating it so that it has 1 single responsibility whilst applying **modular programming**.
 
 
