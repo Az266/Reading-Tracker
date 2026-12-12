@@ -5,14 +5,14 @@
 
 The aim of this project is to help users find books:
 1. A book of their choice
-2. A book that is recommeneded via topic_choice
-The project uses a OpenLibary API to retrive book data allowing users to select books, deadline  and manage their reading, and finally save it all into a CSV file.
+2. A book that is recommended via topic_choice
+The project uses a Open Libary API to retrieve book data allowing users to select books, deadline  and manage their reading, and finally save it all into a CSV file.
 
 ---
 ## Importance of project
 
-- This project helps users stay organised with thier reading.
-- Allows users to stay consistence and meeet personal deadline.
+- This project helps users stay organised with their reading.
+- Allows users to stay consistent and meet personal deadline.
 - - Not only does the program set a deadline for the user:
   - the user can also select their status.
   - users can select a deadline
@@ -38,7 +38,7 @@ The project uses the OpenLibrary Search API:
 | Users can select a book from a list                         | Should run              without crashing      |
 | The program saves results to a CSV file                     |                                              |
 
-# How the porgam works:
+# How the program works:
 1. install pip install -r requirements.txt
 2. Run the program: python reading_book_tracker.py
 
@@ -55,11 +55,11 @@ The project uses the OpenLibrary Search API:
 
 # Personal Improvement:
 
-Initally I created a function that was commited to more than 1 single responsibilty, going against the **Single Responsibility Principle (srp)**. I created my own **code smell**  :skunk:
-To resolve this, i went for an iteratie approach where I  refractored the code separting it so that it has 1 single responsibilty whilst applying **modular programming**.
+Initially I created a function that was committed to more than 1 single responsibility, going against the **Single Responsibility Principle (srp)**. I created my own **code smell**  :skunk:
+To resolve this, I went for an iterative approach where I  refractored the code separating it so that it has 1 single responsibility whilst applying **modular programming**.
 
 
-# Sequnce diagram
+# Sequence diagram
 
 ## Sequence Diagram
 
